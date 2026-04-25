@@ -1,0 +1,500 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 71;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA0000000000000000000001 /* HighwayFuryApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000101 /* HighwayFuryApp.swift */; };
+		AA0000000000000000000002 /* GameRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000102 /* GameRootView.swift */; };
+		AA0000000000000000000003 /* GameViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000103 /* GameViewModel.swift */; };
+		AA0000000000000000000004 /* Math.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000104 /* Math.swift */; };
+		AA0000000000000000000005 /* ECS.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000105 /* ECS.swift */; };
+		AA0000000000000000000006 /* EventBus.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000106 /* EventBus.swift */; };
+		AA0000000000000000000007 /* GameLoop.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000107 /* GameLoop.swift */; };
+		AA0000000000000000000008 /* GameSceneCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000108 /* GameSceneCoordinator.swift */; };
+		AA0000000000000000000009 /* SceneKitRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000109 /* SceneKitRenderer.swift */; };
+		AA0000000000000000000010 /* CameraRig.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000110 /* CameraRig.swift */; };
+		AA0000000000000000000011 /* PlayerBike.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000111 /* PlayerBike.swift */; };
+		AA0000000000000000000012 /* RoadAndEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000112 /* RoadAndEnvironment.swift */; };
+		AA0000000000000000000013 /* Traffic.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000113 /* Traffic.swift */; };
+		AA0000000000000000000014 /* Combat.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000114 /* Combat.swift */; };
+		AA0000000000000000000015 /* AI.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000115 /* AI.swift */; };
+		AA0000000000000000000016 /* HUD.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000116 /* HUD.swift */; };
+		AA0000000000000000000017 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000117 /* Assets.xcassets */; };
+		AA0000000000000000000018 /* WorldProps.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000120 /* WorldProps.swift */; };
+		AA0000000000000000000019 /* GameAssets.scnassets in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000121 /* GameAssets.scnassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AA0000000000000000000101 /* HighwayFuryApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HighwayFuryApp.swift; sourceTree = "<group>"; };
+		AA0000000000000000000102 /* GameRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRootView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000103 /* GameViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewModel.swift; sourceTree = "<group>"; };
+		AA0000000000000000000104 /* Math.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Math.swift; sourceTree = "<group>"; };
+		AA0000000000000000000105 /* ECS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ECS.swift; sourceTree = "<group>"; };
+		AA0000000000000000000106 /* EventBus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventBus.swift; sourceTree = "<group>"; };
+		AA0000000000000000000107 /* GameLoop.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameLoop.swift; sourceTree = "<group>"; };
+		AA0000000000000000000108 /* GameSceneCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameSceneCoordinator.swift; sourceTree = "<group>"; };
+		AA0000000000000000000109 /* SceneKitRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneKitRenderer.swift; sourceTree = "<group>"; };
+		AA0000000000000000000110 /* CameraRig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraRig.swift; sourceTree = "<group>"; };
+		AA0000000000000000000111 /* PlayerBike.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerBike.swift; sourceTree = "<group>"; };
+		AA0000000000000000000112 /* RoadAndEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoadAndEnvironment.swift; sourceTree = "<group>"; };
+		AA0000000000000000000113 /* Traffic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Traffic.swift; sourceTree = "<group>"; };
+		AA0000000000000000000114 /* Combat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Combat.swift; sourceTree = "<group>"; };
+		AA0000000000000000000115 /* AI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AI.swift; sourceTree = "<group>"; };
+		AA0000000000000000000116 /* HUD.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HUD.swift; sourceTree = "<group>"; };
+		AA0000000000000000000117 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA0000000000000000000118 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA0000000000000000000119 /* HighwayFury.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HighwayFury.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA0000000000000000000120 /* WorldProps.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorldProps.swift; sourceTree = "<group>"; };
+		AA0000000000000000000121 /* GameAssets.scnassets */ = {isa = PBXFileReference; lastKnownFileType = folder; path = GameAssets.scnassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AA0000000000000000000201 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA0000000000000000000300 = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000301 /* HighwayFury */,
+				AA0000000000000000000319 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000301 /* HighwayFury */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000302 /* App */,
+				AA0000000000000000000303 /* Engine */,
+				AA0000000000000000000310 /* Gameplay */,
+				AA0000000000000000000121 /* GameAssets.scnassets */,
+				AA0000000000000000000117 /* Assets.xcassets */,
+				AA0000000000000000000118 /* Info.plist */,
+			);
+			path = HighwayFury;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000302 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000101 /* HighwayFuryApp.swift */,
+				AA0000000000000000000102 /* GameRootView.swift */,
+				AA0000000000000000000103 /* GameViewModel.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000303 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000304 /* Core */,
+				AA0000000000000000000305 /* ECS */,
+				AA0000000000000000000306 /* Events */,
+				AA0000000000000000000307 /* Rendering */,
+				AA0000000000000000000308 /* Math */,
+			);
+			path = Engine;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000304 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000107 /* GameLoop.swift */,
+				AA0000000000000000000108 /* GameSceneCoordinator.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000305 /* ECS */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000105 /* ECS.swift */,
+			);
+			path = ECS;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000306 /* Events */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000106 /* EventBus.swift */,
+			);
+			path = Events;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000307 /* Rendering */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000109 /* SceneKitRenderer.swift */,
+				AA0000000000000000000110 /* CameraRig.swift */,
+			);
+			path = Rendering;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000308 /* Math */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000104 /* Math.swift */,
+			);
+			path = Math;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000310 /* Gameplay */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000311 /* Player */,
+				AA0000000000000000000312 /* World */,
+				AA0000000000000000000313 /* Vehicles */,
+				AA0000000000000000000314 /* Combat */,
+				AA0000000000000000000315 /* AI */,
+				AA0000000000000000000316 /* HUD */,
+			);
+			path = Gameplay;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000311 /* Player */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000111 /* PlayerBike.swift */,
+			);
+			path = Player;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000312 /* World */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000112 /* RoadAndEnvironment.swift */,
+				AA0000000000000000000120 /* WorldProps.swift */,
+			);
+			path = World;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000313 /* Vehicles */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000113 /* Traffic.swift */,
+			);
+			path = Vehicles;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000314 /* Combat */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000114 /* Combat.swift */,
+			);
+			path = Combat;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000315 /* AI */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000115 /* AI.swift */,
+			);
+			path = AI;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000316 /* HUD */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000116 /* HUD.swift */,
+			);
+			path = HUD;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000319 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000119 /* HighwayFury.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AA0000000000000000000400 /* HighwayFury */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA0000000000000000000601 /* Build configuration list for PBXNativeTarget "HighwayFury" */;
+			buildPhases = (
+				AA0000000000000000000401 /* Sources */,
+				AA0000000000000000000201 /* Frameworks */,
+				AA0000000000000000000402 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HighwayFury;
+			productName = HighwayFury;
+			productReference = AA0000000000000000000119 /* HighwayFury.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA0000000000000000000500 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					AA0000000000000000000400 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = AA0000000000000000000600 /* Build configuration list for PBXProject "HighwayFury" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA0000000000000000000300;
+			minimizedProjectReferenceProxies = 1;
+			productRefGroup = AA0000000000000000000319 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA0000000000000000000400 /* HighwayFury */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AA0000000000000000000402 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000017 /* Assets.xcassets in Resources */,
+				AA0000000000000000000019 /* GameAssets.scnassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AA0000000000000000000401 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000001 /* HighwayFuryApp.swift in Sources */,
+				AA0000000000000000000002 /* GameRootView.swift in Sources */,
+				AA0000000000000000000003 /* GameViewModel.swift in Sources */,
+				AA0000000000000000000004 /* Math.swift in Sources */,
+				AA0000000000000000000005 /* ECS.swift in Sources */,
+				AA0000000000000000000006 /* EventBus.swift in Sources */,
+				AA0000000000000000000007 /* GameLoop.swift in Sources */,
+				AA0000000000000000000008 /* GameSceneCoordinator.swift in Sources */,
+				AA0000000000000000000009 /* SceneKitRenderer.swift in Sources */,
+				AA0000000000000000000010 /* CameraRig.swift in Sources */,
+				AA0000000000000000000011 /* PlayerBike.swift in Sources */,
+				AA0000000000000000000012 /* RoadAndEnvironment.swift in Sources */,
+				AA0000000000000000000018 /* WorldProps.swift in Sources */,
+				AA0000000000000000000013 /* Traffic.swift in Sources */,
+				AA0000000000000000000014 /* Combat.swift in Sources */,
+				AA0000000000000000000015 /* AI.swift in Sources */,
+				AA0000000000000000000016 /* HUD.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AA0000000000000000000700 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = W55368Q7P8;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA0000000000000000000701 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = W55368Q7P8;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA0000000000000000000702 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HighwayFury/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jaykumargori.highwayfury;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AA0000000000000000000703 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HighwayFury/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.jaykumargori.highwayfury;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AA0000000000000000000600 /* Build configuration list for PBXProject "HighwayFury" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000700 /* Debug */,
+				AA0000000000000000000701 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA0000000000000000000601 /* Build configuration list for PBXNativeTarget "HighwayFury" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000702 /* Debug */,
+				AA0000000000000000000703 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA0000000000000000000500 /* Project object */;
+}
